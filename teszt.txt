@@ -1,0 +1,122 @@
+Hozzon létre egy új repository-t GitHub-on **git-teszt** néven.
+Ezuán töltse fel bele a kitöltött teszt.txt fájlt, ami a teszt eredményeket
+tartalmazza.
+A távoli repository teljes web linkjét (url) másolja be ennek az üzenőfal üzenetnek
+a megjegyzései közé.
+
+
+A tesztfeladatok:
+1. Mi az a repository (repo) Gitben?
+B) Egy projekt mappája, amit Git kezel
+
+2. Mit csinál a git clone parancs?
+B) Letölti a teljes repository-t egy távoli helyről
+
+3. Mire való a git commit?
+B) Elmenti a staging terület tartalmát verzióként
+
+
+4. Mit jelent a staging area?
+ B) Ide kerülnek a commit előtt kiválasztott változtatások
+
+5. Melyik paranccsal adsz hozzá egy konkrét fájlt a staging area-hoz?
+
+B) git add file.txt
+
+6. Mit csinál a git push?
+
+B) Feltölti a lokális commitokat a távoli repository-ba
+
+7. Mit csinál a git pull?
+
+B) Letölti és összevonja a távoli változtatásokat
+
+
+8. Mi az a branch?
+B) A projekt egy külön fejlesztési ága
+
+9. Melyik parancs listázza a branch-eket?
+C) git branch
+
+
+10. Mit csinál a git checkout?
+B) Branch-et vált vagy fájlokat állít vissza
+
+ 
+
+11. Mi az a merge?
+
+C) Commit visszavonása
+
+
+12. Mit csinál a git diff?
+
+B) Megmutatja a változtatásokat két állapot között
+
+
+13. Mi az a conflict (konfliktus)?
+
+B) Amikor két változtatás ütközik
+
+
+14. Hogyan hozol létre új branch-et és azonnal át is váltasz rá?
+
+B) git checkout -b név
+
+
+15. Hogyan nevezel át egy branch-et?
+
+B) git branch -m
+
+16. Mit csinál a git fetch?
+
+B) Letölti a távoli adatokat, de nem merge-eli
+
+17. Mi az a working directory?
+
+B) Az aktuális munkamappa fájlokkal
+
+
+18. Mit csinál a git rm?
+
+B) Törli a fájlt és stagingbe teszi a törlést
+
+19. Hogyan nézed meg a commit előzményeket rövid formában?
+
+B) git log --oneline
+
+
+20. Melyik paranccsal tudsz egy adott commitra visszalépni ideiglenesen?
+
+B) git checkout <commit>
+ 
+
+
+21. Mit csinál a git stash drop?
+
+B) Törli a stash-ben tárolt változtatásokat
+
+
+22. Mi az a cherry-pick Gitben?
+
+B) Egy commit átemelése másik branch-be
+
+
+23. Mi a különbség a git merge és a git rebase között?
+
+B) A merge összevon, a rebase újraírja a történetet
+
+
+24. Mit csinál a git stash?
+
+B) Ideiglenesen elmenti a nem commitolt változásokat
+
+
+25. Mi a különbség a Git és a GitHub között?
+
+B) A Git verziókezelő rendszer, a GitHub online tárhely Git projektekhez
+
+26. Mire való a master (main) branch és a fejlesztési branchek?
+
+B) A master/main a stabil verzió, a fejlesztési branchek új funkciók fejlesztésére szolgálnak
+
